@@ -49,23 +49,35 @@
             margin-bottom: 24px;
         }
 
-        /* Boutons */
-        .link {
-            display: block;
+        /* Cartes sponsors */
+        .sponsor-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
             width: 100%;
-            padding: 16px;
+            padding: 20px;
             margin-bottom: 16px;
             background-color: var(--btn-color);
             color: var(--text-color);
             text-decoration: none;
-            font-weight: 900;
             border-radius: 12px;
             transition: transform 0.15s ease, box-shadow 0.15s ease;
         }
 
-        .link:hover {
+        .sponsor-card:hover {
             transform: translateY(-2px);
             box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+        }
+
+        .sponsor-logo {
+            max-width: 160px;
+            max-height: 64px;
+            object-fit: contain;
+            margin-bottom: 12px;
+        }
+
+        .sponsor-desc {
+            font-weight: 900;
         }
 
         .back {
@@ -95,8 +107,14 @@
         <h1>Merci à nos sponsors</h1>
 
         <!-- Liens sponsors -->
-        <a class="link" href="https://tidd.ly/3SZRpBT" target="_blank">Shining 3D</a>
-        <a class="link" href="https://www.koliris.com/fr" target="_blank">Koliris</a>
+        <a class="sponsor-card" href="https://tidd.ly/3SZRpBT" target="_blank">
+            <img src="https://eu.einstar.com/cdn/shop/files/EINSTAR-LOGO.png?v=1720521907&width=500" alt="Shining 3D" class="sponsor-logo">
+            <span class="sponsor-desc">Einstar et scanner 3D</span>
+        </a>
+        <a class="sponsor-card" href="https://www.koliris.com/fr" target="_blank">
+            <img src="https://www.koliris.com/img/logo-1672131110.jpg" alt="Koliris" class="sponsor-logo">
+            <span class="sponsor-desc">Peinture voiture</span>
+        </a>
 
         <a class="back" href="index.html">&larr; Retour</a>
 
